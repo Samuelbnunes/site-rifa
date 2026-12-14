@@ -12,7 +12,6 @@ ORIGEM = ASSETS / "banner-original.jpg"
 
 # nome -> (x1, y1, x2, y2, formatos)
 RECORTES = {
-    "og": ((0, 83, 1200, 895), ("jpg",)),
     "produtos-masculino": ((325, 84, 910, 246), ("webp", "jpg")),
     "produtos-feminino": ((335, 482, 850, 632), ("webp", "jpg")),
 }
