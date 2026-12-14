@@ -110,6 +110,7 @@ button, input { font: inherit; }
 }
 .admin .btn--ouro { background: #000; color: var(--ouro-claro); }
 .admin__saida { display: grid; gap: 6px; }
+.admin__github a { color: #000; font-weight: 800; }
 .admin__saida textarea { width: 100%; font: .8rem/1.4 ui-monospace, Consolas, monospace; background: #fff; color: #000; }
 .modo-admin [data-sorte], .modo-admin .perfumes { display: none; }
 

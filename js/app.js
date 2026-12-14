@@ -571,6 +571,7 @@ async function copiarJSON() {
   const saida = $('#admin-saida');
   const area = $('#admin-json');
   area.value = json;
+  $('#admin-github').hidden = false;
   try {
     await navigator.clipboard.writeText(json);
     saida.hidden = true;
