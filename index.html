@@ -1,0 +1,182 @@
+<!doctype html>
+<!--
+  SITE_URL = https://rifa-auree.pages.dev
+  Ajuste após o 1º deploy: troque o domínio em og:url, og:image e twitter:image abaixo
+  (precisam ser URLs absolutas para a prévia no WhatsApp/Instagram funcionar).
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rifa Aurée Parfums · Sorteio 20/12</title>
+  <meta name="description" content="Rifa Feminina e Masculina da Aurée Parfums: 200 números, 2 ganhadores. Escolha seus números, escolha seu perfume e reserve pelo WhatsApp.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Aurée Parfums">
+  <meta property="og:title" content="Rifa Aurée Parfums · Sorteio 20/12">
+  <meta property="og:description" content="Rifa Feminina e Masculina · 200 números · 2 ganhadores. Escolha seu perfume e concorra!">
+  <meta property="og:url" content="https://rifa-auree.pages.dev/">
+  <meta property="og:image" content="https://rifa-auree.pages.dev/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="812">
+  <meta property="og:image:alt" content="Arte da Rifa Aurée Parfums com os perfumes e as grades de números">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rifa Aurée Parfums · Sorteio 20/12">
+  <meta name="twitter:description" content="Rifa Feminina e Masculina · 200 números · 2 ganhadores.">
+  <meta name="twitter:image" content="https://rifa-auree.pages.dev/assets/og.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Kaushan+Script&family=Montserrat:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Kaushan+Script&family=Montserrat:wght@400;600;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <!-- Ícones reutilizados via <use href="#i-..."> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-ouro" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#F7E29A"/>
+        <stop offset=".5" stop-color="#D4A437"/>
+        <stop offset="1" stop-color="#8C6A1C"/>
+      </linearGradient>
+    </defs>
+    <symbol id="i-coroa" viewBox="0 0 64 48">
+      <path fill="url(#g-ouro)" d="M8 36 4 10l14 11L32 3l14 18 14-11-4 26z"/>
+      <rect x="8" y="39" width="48" height="6" rx="2" fill="url(#g-ouro)"/>
+      <circle cx="4" cy="8" r="3.5" fill="#F7E29A"/><circle cx="32" cy="3" r="3.5" fill="#F7E29A"/><circle cx="60" cy="8" r="3.5" fill="#F7E29A"/>
+    </symbol>
+    <symbol id="i-bilhete" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v10" stroke-dasharray="0"/><path stroke="currentColor" stroke-width="1.8" stroke-dasharray="1.5 2" d="M14 8v8"/></symbol>
+    <symbol id="i-moedas" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></g></symbol>
+    <symbol id="i-pessoa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></g></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/></g></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8.3 19z"/><path d="M9 8.5c0 3.5 2.5 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2z" fill="currentColor" stroke-width="1"/></g></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-compartilhar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></g></symbol>
+    <symbol id="i-dado" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><g fill="currentColor"><circle cx="8" cy="8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/></g></symbol>
+  </svg>
+
+  <a class="pular" href="#rifas">Pular para os números</a>
+
+  <div class="admin" id="admin" hidden>
+    <p><strong>Modo admin</strong> · clique num número: disponível → reservado → vendido → disponível. Nada é salvo aqui.</p>
+    <div class="admin__acoes">
+      <button type="button" class="btn btn--ouro" id="admin-copiar">Copiar JSON</button>
+    </div>
+    <label class="admin__saida" id="admin-saida" hidden>
+      <span>Copie o conteúdo abaixo e cole em <code>data/rifas.json</code> no GitHub:</span>
+      <textarea id="admin-json" rows="10" readonly spellcheck="false"></textarea>
+    </label>
+  </div>
+
+  <header class="topo">
+    <div class="container topo__in">
+      <a class="logo" href="./" aria-label="Aurée Parfums — início">
+        <svg class="logo__coroa" viewBox="0 0 64 48" aria-hidden="true"><use href="#i-coroa"/></svg>
+        <span class="logo__nome ouro-texto">AURÉE</span>
+        <span class="logo__sub">PARFUMS</span>
+      </a>
+      <p class="slogan">Mais que perfumes, é a sua essência.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero__in">
+        <p class="manuscrito">Uma fragrância pode ser o início de uma grande história.</p>
+
+        <div class="brilho">
+          <div class="painel faixa">
+            <h1 id="hero-titulo" class="faixa__titulo ouro-texto">Rifa Feminina e Masculina</h1>
+            <p class="faixa__sub">200 números · 2 ganhadores · grandes prêmios</p>
+          </div>
+        </div>
+
+        <div class="hero__data" id="hero-data" hidden>
+          <svg class="icone" aria-hidden="true"><use href="#i-calendario"/></svg>
+          <div>
+            <p class="rotulo">Data do sorteio</p>
+            <p class="hero__data-valor" id="data-sorteio"></p>
+          </div>
+        </div>
+
+        <div class="contagem" id="contagem" aria-live="polite" hidden></div>
+
+        <div class="hero__acoes">
+          <a class="btn btn--ouro btn--grande" href="#rifas" id="cta">Escolher meus números</a>
+          <button type="button" class="btn btn--linha js-compartilhar">
+            <svg class="icone" aria-hidden="true"><use href="#i-compartilhar"/></svg>
+            Compartilhar
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rifas" id="rifas" aria-label="Rifas">
+      <div class="container">
+        <div class="aviso" id="aviso-erro" role="alert" hidden>
+          Não foi possível carregar os números. <a id="aviso-whats" href="https://wa.me/5554994726827">Chame no WhatsApp.</a>
+        </div>
+        <div class="abas" role="tablist" aria-label="Escolha a rifa" id="abas"></div>
+        <div class="rifas__grade" id="rifas-lista"></div>
+        <p class="atualizado" id="atualizado" hidden></p>
+      </div>
+    </section>
+
+    <section class="como" aria-labelledby="como-titulo">
+      <div class="container">
+        <h2 id="como-titulo" class="titulo-secao ouro-texto">Como funciona</h2>
+        <ol class="passos">
+          <li><span class="passos__n" aria-hidden="true">1</span><p>Escolha seus números e o perfume que deseja.</p></li>
+          <li><span class="passos__n" aria-hidden="true">2</span><p>Toque em <strong>“Reservar no WhatsApp”</strong> — a mensagem já vai pronta.</p></li>
+          <li><span class="passos__n" aria-hidden="true">3</span><p>A Aurée confirma sua reserva pelo WhatsApp.</p></li>
+        </ol>
+        <p class="nota">Os números só ficam garantidos após a confirmação da Aurée.</p>
+      </div>
+    </section>
+
+    <!-- TODO: regulamento — preencher "regulamento" em data/rifas.json (a seção só aparece com itens) -->
+    <section class="regulamento" id="regulamento" aria-labelledby="regulamento-titulo" hidden>
+      <div class="container">
+        <h2 id="regulamento-titulo" class="titulo-secao ouro-texto">Regulamento</h2>
+        <ol id="regulamento-lista"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__in">
+      <a class="logo logo--mini" href="./" aria-label="Aurée Parfums — início">
+        <svg class="logo__coroa" viewBox="0 0 64 48" aria-hidden="true"><use href="#i-coroa"/></svg>
+        <span class="logo__nome ouro-texto">AURÉE</span>
+        <span class="logo__sub">PARFUMS</span>
+      </a>
+      <p class="rodape__valores">Qualidade · Sofisticação · Exclusividade</p>
+      <a class="btn btn--linha" id="rodape-whats" href="https://wa.me/5554994726827">
+        <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+        <span id="rodape-whats-num">(54) 9 9472-6827</span>
+      </a>
+      <button type="button" class="btn btn--texto js-compartilhar">Compartilhar a rifa</button>
+    </div>
+  </footer>
+
+  <div class="carrinho" id="carrinho" hidden>
+    <div class="container carrinho__in">
+      <p class="carrinho__resumo" id="carrinho-resumo" aria-live="polite"></p>
+      <div class="carrinho__acoes">
+        <button type="button" class="btn btn--ouro" id="reservar">
+          <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+          <span>Reservar no WhatsApp</span>
+        </button>
+        <button type="button" class="btn btn--linha" id="limpar">Limpar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
