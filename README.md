@@ -13,33 +13,31 @@ tools/recortar.py   gera os recortes a partir de assets/banner-original.jpg
 
 ## Hospedagem
 
-### Cloudflare Pages (recomendado — grátis com repo privado)
+Repositório: <https://github.com/Samuelbnunes/site-rifa> (branch `main`).
+
+### Cloudflare Pages (recomendado — grátis mesmo com repo privado)
 1. Em <https://dash.cloudflare.com> → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-2. Escolha o repositório `rifa-auree`.
+2. Autorize o GitHub e escolha `Samuelbnunes/site-rifa`.
 3. Framework preset: **None** · Build command: *(vazio)* · Build output directory: `/`.
-4. **Save and Deploy**. A partir daí, **cada commit na `main` publica sozinho** (~1 min).
-5. Depois do 1º deploy, se o endereço não for `https://rifa-auree.pages.dev`, troque o domínio nas tags `og:url`, `og:image` e `twitter:image` do `index.html` (comentário `SITE_URL` no topo).
+4. **Save and Deploy**. A partir daí, **cada push na `main` publica sozinho** (~1 min).
+5. Endereço esperado: `https://site-rifa.pages.dev`. Se o Cloudflare der outro subdomínio, troque o domínio nas tags `og:url`, `og:image` e `twitter:image` do `index.html` (comentário `SITE_URL` no topo).
 
-### Alternativa: GitHub Pages
-Exige repositório **público** no plano grátis — tudo bem, o JSON não tem dados pessoais.
-Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
+### Plano B: GitHub Pages
+No plano grátis o repositório precisa ser **público** (o JSON não tem dados pessoais, então tudo bem).
+1. Repo → **Settings** → **Pages** → Source: *Deploy from a branch* → `main` / `(root)` → **Save**.
+2. Endereço: `https://samuelbnunes.github.io/site-rifa/`.
+3. Troque o `SITE_URL` no `index.html` (tags `og:url`, `og:image`, `twitter:image`) para esse endereço.
 
-### Criar o repositório no GitHub (sem `gh`)
-1. Crie um repo **privado** vazio chamado `rifa-auree` em <https://github.com/new> (sem README).
-2. Na pasta do projeto:
-   ```bash
-   git remote add origin https://github.com/SEU-USUARIO/rifa-auree.git
-   git push -u origin main
-   ```
-Com o GitHub CLI instalado e logado: `gh repo create rifa-auree --private --source . --push`.
+O site usa só caminhos relativos, então funciona tanto na raiz quanto na subpasta `/site-rifa/`.
 
 ## Atualizar números vendidos / reservados
 
-1. Abra o site com `?admin=1` no fim do endereço (ex.: `https://rifa-auree.pages.dev/?admin=1`).
+1. Abra o site com `?admin=1` no fim do endereço: `https://site-rifa.pages.dev/?admin=1`.
    Não há link para esse modo em lugar nenhum.
 2. Clique nos números: **disponível → reservado → vendido → disponível**.
 3. Clique em **Copiar JSON** (se o navegador bloquear, o texto aparece numa caixa para copiar).
-4. No GitHub, abra `data/rifas.json` → ✏️ **Edit** → apague tudo → cole → **Commit changes**.
+   Logo abaixo aparece o link para editar o arquivo no GitHub.
+4. Abra <https://github.com/Samuelbnunes/site-rifa/edit/main/data/rifas.json> → apague tudo → cole → **Commit changes**.
 5. Em ~1 min o site está atualizado (o `atualizadoEm` já vem com a hora da cópia).
 
 O modo admin **não salva nada** e não tem senha: só publica quem tem acesso ao repositório.
@@ -52,7 +50,7 @@ Também dá para editar o JSON à mão. Regras:
 - valide em <https://jsonlint.com> se tiver dúvida.
 
 ## Registrar o número sorteado
-Em `data/rifas.json`, na rifa certa: `"numeroSorteado": "37"`. O site destaca “Número sorteado: 37” e põe uma coroa na célula.
+Em [`data/rifas.json`](https://github.com/Samuelbnunes/site-rifa/edit/main/data/rifas.json), na rifa certa: `"numeroSorteado": "37"` (com aspas, 2 dígitos) → **Commit changes**. O site destaca “Número sorteado: 37” e põe uma coroa na célula.
 
 ## Outras alterações (todas em `data/rifas.json`)
 | O quê | Campo |
