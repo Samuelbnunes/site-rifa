@@ -80,3 +80,4 @@ Coloque a arte oficial em `assets/banner-original.jpg` e rode:
 python -m pip install pillow
 python tools/recortar.py
 ```
+
