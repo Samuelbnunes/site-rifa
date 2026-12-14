@@ -179,7 +179,12 @@ button, input { font: inherit; }
 .hero__data-valor { font-weight: 800; font-size: 1.1rem; color: var(--texto); }
 .hero__data-valor::first-letter { text-transform: uppercase; }
 
-.contagem { display: grid; justify-items: center; gap: 6px; }
+.contagem { display: grid; justify-items: center; gap: 6px; min-height: 44px; }
+/* Reserva o espaço até o JSON chegar (evita layout shift) */
+.carregando { visibility: hidden; }
+.hero__data { min-height: 56px; }
+.abas:empty { height: 64px; }
+.rifas__grade:empty { min-height: 100vh; }
 .contagem__texto {
   font: 900 clamp(1.4rem, 6vw, 2rem)/1.1 var(--fonte-titulo); color: var(--ouro-claro);
 }

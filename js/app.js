@@ -253,7 +253,7 @@ function render() {
   for (const r of d.rifas) {
     const sec = document.getElementById(r.id);
     pintarRifa(r, sec);
-    const primeiro = $('.num', sec);
+    const primeiro = $('.num[data-n]', sec);
     primeiro.tabIndex = 0;
   }
 
@@ -267,10 +267,13 @@ function renderInfos() {
   const d = state.dados;
 
   // Data do sorteio
-  if (d.dataSorteio) {
+  const heroData = $('#hero-data');
+  heroData.classList.remove('carregando');
+  $('#contagem').classList.remove('carregando');
+  if (d.dataSorteio && !state.falhou) {
     $('#data-sorteio').textContent = dataPorExtenso(d.dataSorteio) + (d.horaSorteio ? ` às ${d.horaSorteio.replace(':', 'h')}` : '');
-    $('#hero-data').hidden = false;
-  }
+    heroData.hidden = false;
+  } else heroData.hidden = true;
 
   // Atualizado em
   const at = $('#atualizado');
